@@ -1,0 +1,17 @@
+# Virtualenv
+.venv/
+
+# Build artifacts
+build/
+dist/
+htmlcov/
+*.egg-info/
+
+# Caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+
+# Tests
+tests/

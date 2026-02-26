@@ -1,0 +1,16 @@
+name: Call Shared
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ master, staging, feat/*, fix/* ]
+  pull_request:
+    branches: [ master, staging ]
+
+jobs:
+  default:
+    uses: bigdatabr/infra-team-ci-cd-catalog/.github/workflows/eng-team-default.yml@master
+    with:
+      python_version: "3.12"
+    secrets:
+      GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}

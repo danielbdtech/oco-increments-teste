@@ -1,0 +1,19 @@
+title = "BigData - Default Gitleaks Config"
+
+[extend]
+useDefault = true
+
+[report]
+format = "json"
+
+[allowlist]
+description = "Ignore virtualenv, catalog and common vendor dirs"
+paths = [
+  '''(^|/)\.venv/''',
+  '''(^|/)\.catalog/''',
+  '''(^|/)\.git/''',
+  '''(^|/)node_modules/''',
+  '''(^|/)dist/''',
+  '''(^|/)build/''',
+  '''(^|/)htmlcov/'''
+]

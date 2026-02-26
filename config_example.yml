@@ -1,0 +1,6 @@
+client_id: "1"
+
+priorization:
+  input_table: "catalog.schema.model_recommendations"
+  output_table: "catalog.schema.prioritized_recommendations"
+  top_n: 30

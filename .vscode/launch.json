@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "IncrementsPriorization - Local Test",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--database_catalog", "<catalog>",
+                "--database_schema", "<schema>",
+                "--config_s3_path", "s3://<bucket>/configs/increments-priorization/config.yml",
+                "--pipeline_execution_id", "local-pipeline-001",
+                "--uuid", "local-debug-001"
+            ],
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            },
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
