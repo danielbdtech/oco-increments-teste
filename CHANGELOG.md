@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-02-26
+
 ### Added
 - `IncrementsPriorization` aggregate root (`domain/increments_priorization.py`) com método `prioritize()`: window por `store_id`, `row_number` sobre `target.purchase_probability` DESC, filtro `priority <= top_n` e remoção de `model_selector_id`
 - `_output_schema()` no aggregate: garante schema consistente (adiciona `priority: IntegerType`, remove `model_selector_id`) em DataFrames vazios retornados por guarda defensiva
@@ -23,6 +25,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `.github/copilot-instructions.md`: adicionada seção project-specific no topo do arquivo com contexto acionável para agentes de IA, cobrindo arquitetura do projeto, convenções de nomenclatura (`priorization`), acesso ao struct aninhado `target.purchase_probability`, modo de escrita `overwrite`, injeção da coluna de linhagem `_pipeline_execution_id` na camada de aplicação, os dois execution IDs do `execute()`, fluxo do `top_n` entre camadas, schema de entrada com struct aninhado, padrões de teste (conftest, `_make_row`, mock de `DataFrame.write`) e parâmetros do CLI
 
 ## [0.0.1] - 2026-02-26
+
 
 ### Added
 - Initial project structure following DDD Layered Architecture
